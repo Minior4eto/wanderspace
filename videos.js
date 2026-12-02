@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "TXDMcpYyIoY",
+    title: "Two Unique Depictions of Death",
+    by: "Pancake",
+    secs: 1464,
+    check: "checked",
+    themes: ["mortality"],
+    blurb: "An exploration of how different stories and characters personify and interpret the concept of mortality.",
+    ask: "How do personifications of death in art help us process our own mortality?",
+    lang: "en"
+  },
+  {
+    id: "45TviPsv3bw",
+    title: "The Prison Of Being You",
+    by: "Boklosophy",
+    secs: 325,
+    check: "checked",
+    themes: ["identity","love"],
+    blurb: "Explores the burden of identity and societal expectations through Satoshi Kon's Perfect Blue and personal reflection.",
+    ask: "Is your sense of self truly your own, or built from the expectations of others?",
+    lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "This video explores how overanalyzing life creates paralysis and alienates us from experiencing human existence directly.",
+    ask: "Does constant analysis protect us from living, or does it prevent us from actually being present?",
+    lang: "en"
   }
 ];
