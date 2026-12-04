@@ -1,0 +1,60 @@
+Approved channels: 16
+Learning from 24 loved video(s) and 11 hated one(s).
+  ! Gemini models to try: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-latest, gemini-flash-lite-latest
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.8-flash is not answering, trying the next one
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.7-flash is not answering, trying the next one
+Searching for: "Perfect Days movie beauty of routine video essay", "Ikiru Kurosawa meaningful life video essay", "Girls Last Tour finding peace in emptiness", "Edward Hopper paintings of urban solitude essay", "Sonny Boy anime identity and growing up", "Macbeth tragedy of ambition video essay", "Vinland Saga farmland arc peace video essay", "Texhnolyze acceptance of despair video essay", "Wanderer above Sea of Fog solitude essay", "Bojack Horseman view on death video essay", "the hidden philosophy of a film", "what this painting says about death"
+679 video(s) found, 258 passed the cheap filters (30 from searches).
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+Similarity measured with embeddings. Closest to the shelf:
+  0.477  Sisyphus 55 — stop overthinking this  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — how you are ruining your brain  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — how to lock in & glow up this winter  [like: who you are is what you are when you are]
+  0.476  Sisyphus 55 — there will be no closure  [like: love cannot fix you]
+  0.476  Sisyphus 55 — the fear of enjoying your life  [like: who you are is what you are when you are]
+  0.473  Sisyphus 55 — there is no right way to live  [like: who you are is what you are when you are]
+  0.470  Alastair — The pain of becoming who you really are  [like: The pain of reinventing yourself]
+  0.469  Verse Creates — The cost of greatness  [like: The cure to feeling lost in life]
+  0.468  Sisyphus 55 — how to make things when you hate everything you make  [like: who you are is what you are when you are]
+  0.466  Pancake — My Favorite Depictions of Demons  [like: My Favorite Depictions of Death]
+  0.465  Pancake — My Favorite Depictions of Angels  [like: My Favorite Depictions of Death]
+  0.463  Verse Creates — What if it actually works out?  [like: The cure to feeling lost in life]
+  0.462  Pancake — Two Unique Depictions of Death  [like: My Favorite Depictions of Death]
+  0.462  Sisyphus 55 — this is your sign to learn a new language  [like: who you are is what you are when you are]
+  0.462  Pancake — My Favorite Movie  [like: My Favorite Depictions of Death]
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.8-flash is not answering, trying the next one
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.7-flash is not answering, trying the next one
+KEEP 8/10  Sisyphus 55 — stop overthinking this  (It is an existential personal essay by Sisyphus 55 exploring hyper-reflection and anxiety through animated philosophical storytelling.)
+drop 3/10  Sisyphus 55 — how you are ruining your brain  (It leans into self-help and lifestyle advice regarding modern digital habits rather than a philosophical exploration through story.)
+drop 2/10  Sisyphus 55 — how to lock in & glow up this winter  (It leans into motivational, self-help, and productivity advice rather than a narrative-driven philosophical exploration.)
+KEEP 9/10  Alastair — The pain of becoming who you really are  (It is a reflective personal video essay by Alastair exploring identity, personal transformation, and the emotional cost of self-discovery.)
+KEEP 9/10  Verse Creates — The cost of greatness  (It is a reflective personal essay exploring the existential sacrifices, identity loss, and burden of pursuing ambition, matching the channel's philosophical…)
+drop 4/10  Pancake — My Favorite Depictions of Demons  (It functions primarily as a horror film showcase and media recommendation list rather than a focused philosophical essay.)
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.8-flash is not answering, trying the next one
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.7-flash is not answering, trying the next one
+KEEP 9/10  Pancake — My Favorite Depictions of Angels  (Follows the exact format of the user's loved video 'My Favorite Depictions of Death' by Pancake, exploring human mortality and divinity through film.)
+KEEP 9/10  Verse Creates — What if it actually works out?  (It is an introspective personal essay on hope and anxiety, matching loved videos from the same channel.)
+KEEP 10/10  Pancake — Two Unique Depictions of Death  (Directly matches the channel, tone, and philosophical theme of a video the user already loves ('My Favorite Depictions of Death').)
+KEEP 9/10  Verse Creates — The Nostalgia Paradox  (It is a philosophical personal essay exploring memory, time, and human longing by a channel the user loves.)
+KEEP 9/10  imdanjo — The Most Beautiful Portrayal of Death  (Explores mortality and beauty through manga storytelling, closely matching the user's favorite essays on death and art.)
+KEEP 10/10  Boklosophy — The Prison Of Being You  (It explores the philosophical question of identity and selfhood through Satoshi Kon's Perfect Blue and personal essay, matching loved videos from the same…)
+KEEP 9/10  Boklosophy — Winning DESTROYED My Life  (From a favored channel, this video uses Asuka's arc in Evangelion and personal essay to explore identity and performance-based self-worth.)
+Found plenty, stopping the judge here.
++ TXDMcpYyIoY  Pancake — Two Unique Depictions of Death (24 min, score 10)
++ 45TviPsv3bw  Boklosophy — The Prison Of Being You (5 min, score 10)
++ yVN7qBv3kf8  Alastair — The pain of becoming who you really are (8 min, score 9)
+Added 3 video(s).
