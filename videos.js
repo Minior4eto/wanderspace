@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "TXDMcpYyIoY",
+    title: "Two Unique Depictions of Death",
+    by: "Pancake",
+    secs: 1464,
+    check: "checked",
+    themes: ["mortality"],
+    blurb: "This video explores how different stories portray mortality and shape human attitudes toward dying.",
+    ask: "How do narrative depictions of mortality alter our relationship with our own inevitable end?",
+    lang: "en"
+  },
+  {
+    id: "45TviPsv3bw",
+    title: "The Prison Of Being You",
+    by: "Boklosophy",
+    secs: 325,
+    check: "checked",
+    themes: ["identity","love"],
+    blurb: "The video explores the struggle of identity, self-perception, and loneliness through Satoshi Kon's psychological thriller Perfect Blue.",
+    ask: "Are you defined by your inner sense of self, or the expectations others place upon you?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "A reflective video essay examining the painful process of shedding past identities to discover your true self.",
+    ask: "What versions of yourself have you had to leave behind in order to grow?",
+    lang: "en"
   }
 ];
