@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "An exploration of the emotional cost and grief involved in shedding old identities to discover oneself.",
+    ask: "What parts of who you used to be did you have to mourn in order to grow?",
+    lang: "en"
+  },
+  {
+    id: "61rmMkEdySM",
+    title: "The cost of greatness",
+    by: "Verse Creates",
+    secs: 482,
+    check: "checked",
+    themes: ["meaning"],
+    blurb: "This video examines the personal, emotional, and psychological toll required by the pursuit of greatness.",
+    ask: "What parts of yourself are you willing to sacrifice in pursuit of an extraordinary life?",
+    lang: "en"
+  },
+  {
+    id: "B42k2y8m0MA",
+    title: "My Favorite Depictions of Angels",
+    by: "Pancake",
+    secs: 1432,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "An exploration of how artistic portrayals of angels reflect humanity's search for the divine and moral purpose.",
+    ask: "What do our visions of the divine reveal about our understanding of being human?",
+    lang: "en"
   }
 ];
