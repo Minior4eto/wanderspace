@@ -1,0 +1,39 @@
+Approved channels: 16
+Learning from 24 loved video(s) and 11 hated one(s).
+  ! Gemini models to try: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-latest, gemini-flash-lite-latest
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+Searching for: "myth of icarus accepting mediocrity video essay", "loneliness in edward hopper paintings video essay", "the tragedy of being ordinary cinema essay", "goya saturn devouring his son art essay", "depiction of death in animation visual essay", "sympathy for the monster frankenstein video essay", "melancholy of growing up anime video essay", "burden of immortality in fiction video essay", "orpheus looking back grief story video essay", "quiet desperation in modern cinema video essay", "the hidden philosophy of a film", "what this painting says about death"
+730 video(s) found, 275 passed the cheap filters (47 from searches).
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+Similarity measured with embeddings. Closest to the shelf:
+  0.477  Sisyphus 55 — stop overthinking this  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — how you are ruining your brain  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — how to lock in & glow up this winter  [like: who you are is what you are when you are]
+  0.476  Sisyphus 55 — there will be no closure  [like: love cannot fix you]
+  0.476  Sisyphus 55 — the fear of enjoying your life  [like: who you are is what you are when you are]
+  0.473  Sisyphus 55 — there is no right way to live  [like: who you are is what you are when you are]
+  0.470  Alastair — The pain of becoming who you really are  [like: The pain of reinventing yourself]
+  0.469  Verse Creates — The cost of greatness  [like: The cure to feeling lost in life]
+  0.468  Sisyphus 55 — how to make things when you hate everything you make  [like: who you are is what you are when you are]
+  0.466  Pancake — My Favorite Depictions of Demons  [like: My Favorite Depictions of Death]
+  0.465  Pancake — My Favorite Depictions of Angels  [like: My Favorite Depictions of Death]
+  0.463  Verse Creates — What if it actually works out?  [like: The cure to feeling lost in life]
+  0.462  Pancake — Two Unique Depictions of Death  [like: My Favorite Depictions of Death]
+  0.462  Sisyphus 55 — this is your sign to learn a new language  [like: who you are is what you are when you are]
+  0.462  Pancake — My Favorite Movie  [like: My Favorite Depictions of Death]
+KEEP 8/10  Sisyphus 55 — stop overthinking this  (Fits the shelf well as a personal existential essay on rumination and living, matching the tone of loved videos by this creator.)
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+drop 3/10  Sisyphus 55 — how you are ruining your brain  (It leans into digital self-help and lifestyle habits rather than an existential philosophical reflection through storytelling.)
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+drop 1/10  Sisyphus 55 — how to lock in & glow up this winter  (Explicitly framed as motivational, self-help, and productivity advice, which is an automatic rejection rule.)
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+  ! Model gemini-3.8-flash is not answering, trying the next one
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+KEEP 9/10  Alastair — The pain of becoming who you really are  (From a creator the viewer loves, this video essay explores the existential struggle and grief of outgrowing past identities.)
+Out of time for judging, using what was found so far.
++ yVN7qBv3kf8  Alastair — The pain of becoming who you really are (8 min, score 9)
++ yJG3giOd1Mk  Sisyphus 55 — stop overthinking this (9 min, score 8)
+Added 2 video(s).
