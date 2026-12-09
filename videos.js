@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "45TviPsv3bw",
+    title: "The Prison Of Being You",
+    by: "Boklosophy",
+    secs: 325,
+    check: "checked",
+    themes: ["identity","love"],
+    blurb: "An examination of identity and self-alienation through the psychological unraveling depicted in Satoshi Kon's Perfect Blue.",
+    ask: "How much of your identity is truly yours versus created by the expectations of others?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "The video explores the emotional suffering and grief inherent in outgrowing past versions of oneself.",
+    ask: "What part of yourself did you have to grieve in order to grow?",
+    lang: "en"
+  },
+  {
+    id: "61rmMkEdySM",
+    title: "The cost of greatness",
+    by: "Verse Creates",
+    secs: 482,
+    check: "checked",
+    themes: ["meaning"],
+    blurb: "The video examines the hidden emotional and human toll that comes with striving for greatness.",
+    ask: "Is achieving greatness worth the personal sacrifice and loneliness it often demands?",
+    lang: "en"
   }
 ];
