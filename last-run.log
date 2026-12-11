@@ -1,0 +1,44 @@
+Approved channels: 16
+Learning from 24 loved video(s) and 11 hated one(s).
+  ! Gemini models to try: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-flash-latest, gemini-flash-lite-latest
+Searching for: "loneliness in Edward Hopper paintings video essay", "myth of Icarus and modern ambition essay", "Vinland Saga letting go of hatred essay", "the quiet sorrow of Perfect Days essay", "depictions of mortality in animation video essay", "Frankenstein and the tragedy of being unloved", "Synecdoche New York wasting your life essay", "when the villain gives up video essay", "Goya Saturn Devouring His Son existential dread", "Bojack Horseman the exhaustion of changing yourself", "the hidden philosophy of a film", "what this painting says about death"
+705 video(s) found, 260 passed the cheap filters (31 from searches).
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+  ! Gemini HTTP 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: 
+Similarity measured with embeddings. Closest to the shelf:
+  0.478  Sisyphus 55 — how you are ruining your brain  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — stop overthinking this  [like: who you are is what you are when you are]
+  0.477  Sisyphus 55 — how to lock in & glow up this winter  [like: who you are is what you are when you are]
+  0.476  Sisyphus 55 — there will be no closure  [like: love cannot fix you]
+  0.476  Sisyphus 55 — the fear of enjoying your life  [like: who you are is what you are when you are]
+  0.473  Sisyphus 55 — there is no right way to live  [like: who you are is what you are when you are]
+  0.470  Alastair — The pain of becoming who you really are  [like: The pain of reinventing yourself]
+  0.469  Verse Creates — The cost of greatness  [like: The cure to feeling lost in life]
+  0.468  Sisyphus 55 — how to make things when you hate everything you make  [like: who you are is what you are when you are]
+  0.466  Pancake — My Favorite Depictions of Demons  [like: My Favorite Depictions of Death]
+  0.466  Verse Creates — What if it actually works out?  [like: The cure to feeling lost in life]
+  0.465  Pancake — My Favorite Depictions of Angels  [like: My Favorite Depictions of Death]
+  0.462  Pancake — Two Unique Depictions of Death  [like: My Favorite Depictions of Death]
+  0.462  Sisyphus 55 — this is your sign to learn a new language  [like: who you are is what you are when you are]
+  0.462  Pancake — My Favorite Movie  [like: My Favorite Depictions of Death]
+drop 3/10  Sisyphus 55 — how you are ruining your brain  (Sounds more like habit critique or self-help advice about modern attention and media than deep story-driven philosophy.)
+KEEP 8/10  Sisyphus 55 — stop overthinking this  (From a favorite creator, this essay offers an existential reflection on analysis paralysis rather than standard self-help advice.)
+drop 1/10  Sisyphus 55 — how to lock in & glow up this winter  (Despite coming from a favored creator, this is framed as motivational self-help and productivity advice.)
+KEEP 9/10  Alastair — The pain of becoming who you really are  (From a favorite creator, this reflective personal essay explores identity, transformation, and the existential cost of outgrowing past versions of yourself.)
+KEEP 9/10  Verse Creates — The cost of greatness  (From a favorite creator, this video fits the channel's reflective, narrative style examining ambition, sacrifice, and human fulfillment.)
+drop 4/10  Pancake — My Favorite Depictions of Demons  (Unlike 'Depictions of Death', this rapid survey of dozens of horror and comedy films leans into a media catalog rather than sustained philosophical inquiry.)
+  ! Gemini HTTP 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "statu
+KEEP 9/10  Verse Creates — What if it actually works out?  (From a favored creator, this is a meditative personal essay exploring anxiety, hope, and existential trust in the future.)
+KEEP 9/10  Pancake — My Favorite Depictions of Angels  (From the creator of 'My Favorite Depictions of Death', this essay examines how cinematic angels reflect human longing, morality, and transcendence.)
+KEEP 9/10  Pancake — Two Unique Depictions of Death  (Direct follow-up to a channel and video the viewer already loves, exploring mortality through storytelling and personifications of death.)
+KEEP 9/10  Verse Creates — The Nostalgia Paradox  (From a favorite creator, this reflective essay explores the bittersweet tension of memory and longing for the past.)
+KEEP 9/10  imdanjo — The Most Beautiful Portrayal of Death  (Explores mortality and executions through Shinichi Sakamoto's manga Innocent, matching the channel's philosophical storytelling style.)
+KEEP 10/10  Boklosophy — The Prison Of Being You  (From a favorite creator, this deeply reflective video uses Satoshi Kon's Perfect Blue to explore identity and alienation.)
+drop 4/10  Alastair — You are one decision away from a different life  (Leans heavily into motivational self-help and creative inspiration rather than a grounded philosophical inquiry.)
+KEEP 9/10  Boklosophy — Winning DESTROYED My Life  (From a preferred channel, this video essay uses Asuka from Evangelion to reflect deeply on performance-based identity and self-worth.)
+Found plenty, stopping the judge here.
++ 45TviPsv3bw  Boklosophy — The Prison Of Being You (5 min, score 10)
++ yVN7qBv3kf8  Alastair — The pain of becoming who you really are (8 min, score 9)
++ 61rmMkEdySM  Verse Creates — The cost of greatness (8 min, score 9)
+Added 3 video(s).
