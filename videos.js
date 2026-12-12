@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "kyF_zPraPiI",
+    title: "there will be no closure",
+    by: "Sisyphus 55",
+    secs: 347,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "This essay explores the elusive desire for emotional closure and how we endure unresolved endings.",
+    ask: "Can peace be found in an ending that leaves everything unresolved?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "An exploration of the internal grief and struggle required to outgrow previous versions of yourself.",
+    ask: "What parts of who you were did you have to mourn in order to grow?",
+    lang: "en"
+  },
+  {
+    id: "61rmMkEdySM",
+    title: "The cost of greatness",
+    by: "Verse Creates",
+    secs: 482,
+    check: "checked",
+    themes: ["meaning"],
+    blurb: "An exploration of the heavy emotional and existential sacrifices demanded by the pursuit of extraordinary achievement.",
+    ask: "What essential parts of yourself are you willing to sacrifice in pursuit of greatness?",
+    lang: "en"
   }
 ];
