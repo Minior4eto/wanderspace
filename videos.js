@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "TXDMcpYyIoY",
+    title: "Two Unique Depictions of Death",
+    by: "Pancake",
+    secs: 1464,
+    check: "checked",
+    themes: ["mortality"],
+    blurb: "An examination of how contrasting fictional portrayals of death reflect human anxiety and acceptance of mortality.",
+    ask: "How does imagining death as a character change the way we confront our own end?",
+    lang: "en"
+  },
+  {
+    id: "kyF_zPraPiI",
+    title: "there will be no closure",
+    by: "Sisyphus 55",
+    secs: 347,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "The essay explores the myth of emotional closure and how to live with unresolved endings.",
+    ask: "Can we truly move forward in life without ever receiving complete answers?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "The video examines the emotional cost and grief of shedding past identities to discover who you truly are.",
+    ask: "What parts of your former self did you have to mourn in order to grow?",
+    lang: "en"
   }
 ];
