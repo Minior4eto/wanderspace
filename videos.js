@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "kyF_zPraPiI",
+    title: "there will be no closure",
+    by: "Sisyphus 55",
+    secs: 347,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "An essay examining the myth of resolution and learning to live with unresolved endings.",
+    ask: "How do we find peace when life refuses to give us neat, satisfying answers?",
+    lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "An essay on the struggle of living trapped inside your own mind instead of experiencing reality directly.",
+    ask: "Are you missing out on actually living because you are too busy trying to analyze it?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "This video explores the existential discomfort and loss involved in personal transformation and growth.",
+    ask: "What parts of your past self must you let go of to truly grow?",
+    lang: "en"
   }
 ];
