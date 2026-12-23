@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "_0Pz06N6v0U",
+    title: "What if it actually works out?",
+    by: "Verse Creates",
+    secs: 542,
+    check: "checked",
+    themes: ["meaning"],
+    blurb: "A personal reflection on overcoming existential anxiety by entertaining the possibility of hope and positive outcomes.",
+    ask: "What changes in your life when you choose hope over the fear of catastrophe?",
+    lang: "en"
+  },
+  {
+    id: "TXDMcpYyIoY",
+    title: "Two Unique Depictions of Death",
+    by: "Pancake",
+    secs: 1464,
+    check: "checked",
+    themes: ["mortality"],
+    blurb: "The video explores how different works of art and fiction portray mortality and human attitudes toward death.",
+    ask: "How do artistic portrayals of death shape our understanding of our own mortality?",
+    lang: "en"
+  },
+  {
+    id: "kyF_zPraPiI",
+    title: "there will be no closure",
+    by: "Sisyphus 55",
+    secs: 347,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "The video reflects on the myth of closure and learning to live with unresolved endings.",
+    ask: "How do we find peace when life refuses to give us clean endings?",
+    lang: "en"
   }
 ];
