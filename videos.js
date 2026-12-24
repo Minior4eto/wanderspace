@@ -199,5 +199,16 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "A personal essay reflecting on the grief and necessity of shedding past selves to become who you are.",
+    ask: "What part of your former self was the hardest to let go of?",
+    lang: "en"
   }
 ];
