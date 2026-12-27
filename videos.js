@@ -199,5 +199,16 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "The paralyzing cycle of overthinking and how it disconnects us from authentic living.",
+    ask: "What would change if you stopped trying to figure your life out and simply lived it?",
+    lang: "en"
   }
 ];
