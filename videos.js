@@ -199,5 +199,27 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "An animated essay reflecting on the anxiety of overthinking and the struggle to remain present.",
+    ask: "How often does overthinking pull you away from simply experiencing your life?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "The video examines the emotional cost and quiet grief of shedding past identities to discover oneself.",
+    ask: "What part of yourself must you mourn in order to grow?",
+    lang: "en"
   }
 ];
