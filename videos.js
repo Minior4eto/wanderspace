@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "The video examines the emotional struggle and shedding of identity required to grow into oneself.",
+    ask: "What parts of who you were must you grieve in order to change?",
+    lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "An exploration of how heightened self-consciousness can paralyze action and distance us from living.",
+    ask: "Does analyzing your life too deeply prevent you from actually living it?",
+    lang: "en"
+  },
+  {
+    id: "61rmMkEdySM",
+    title: "The cost of greatness",
+    by: "Verse Creates",
+    secs: 482,
+    check: "checked",
+    themes: ["meaning"],
+    blurb: "An exploration of the hidden sacrifices and isolation required in the pursuit of exceptional achievement.",
+    ask: "Is achieving greatness worth the parts of yourself you have to abandon along the way?",
+    lang: "en"
   }
 ];
