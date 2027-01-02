@@ -199,5 +199,38 @@ window.WANDERSPACE_VIDEOS = [
     blurb: "An essay exploring how human identity is shaped by time and the present moment.",
     ask: "Are you defined by your past, or only by who you are right now?",
     lang: "en"
+  },
+  {
+    id: "45TviPsv3bw",
+    title: "The Prison Of Being You",
+    by: "Boklosophy",
+    secs: 325,
+    check: "checked",
+    themes: ["identity","love"],
+    blurb: "An exploration of selfhood and the alienation of living up to external expectations through Perfect Blue.",
+    ask: "How much of your identity is truly yours, rather than a projection of others' expectations?",
+    lang: "en"
+  },
+  {
+    id: "yJG3giOd1Mk",
+    title: "stop overthinking this",
+    by: "Sisyphus 55",
+    secs: 567,
+    check: "checked",
+    themes: ["absurd"],
+    blurb: "This video explores how overthinking distorts reality and distance us from living authentically in the present.",
+    ask: "How often does your analysis of life prevent you from actually experiencing it?",
+    lang: "en"
+  },
+  {
+    id: "yVN7qBv3kf8",
+    title: "The pain of becoming who you really are",
+    by: "Alastair",
+    secs: 501,
+    check: "checked",
+    themes: ["identity"],
+    blurb: "A personal essay examining the grief and struggle of shedding past selves to find authenticity.",
+    ask: "What parts of yourself did you have to mourn to become who you are?",
+    lang: "en"
   }
 ];
